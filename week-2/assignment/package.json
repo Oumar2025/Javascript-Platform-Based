@@ -1,0 +1,12 @@
+{
+  "name": "week-2-variables-operators",
+  "version": "1.0.0",
+  "description": "Week 2 assignment: JavaScript variables and operators",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["javascript", "variables", "operators", "assignment"],
+  "author": "Oumarou Fofana <hp.oumaroulife2023@gmail.com>",
+  "license": "ISC"
+}

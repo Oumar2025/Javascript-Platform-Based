@@ -1,0 +1,16 @@
+{
+  "name": "week-1-age-calculator",
+  "version": "1.0.0",
+  "description": "Week 1 assignment: Age calculator using Node.js and Moment.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node app.js 1995-08-20"
+  },
+  "keywords": ["nodejs", "momentjs", "age-calculator"],
+  "author": "Oumarou Fofana <hp.oumaroulife2023@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "moment": "^2.30.1"
+  }
+}
